@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/</item>
+        <item>@font/acme</item>
+        <item>@font/aldrich</item>
+        <item>@font/alegreya_sans_sc_thin</item>
+        <item>@font/amaranth</item>
+        <item>@font/anonymous_pro</item>
+        <item>@font/assistant_extralight</item>
+        <item>@font/atomic_age</item>
+        <item>@font/audiowide</item>
+        <item>@font/basic</item>
+        <item>@font/bilbo_swash_caps</item>
+        <item>@font/black_ops_one</item>
+        <item>@font/carter_one</item>
+        <item>@font/contrail_one</item>
+        <item>@font/fredoka_one</item>
+        <item>@font/fugaz_one</item>
+        <item>@font/gochi_hand</item>
+        <item>@font/gorditas</item>
+        <item>@font/keania_one</item>
+        <item>@font/lilita_one</item>
+        <item>@font/londrina_solid</item>
+        <item>@font/maiden_orange</item>
+        <item>@font/margarine</item>
+        <item>@font/merienda_one</item>
+        <item>@font/metamorphous</item>
+        <item>@font/miriam_libre</item>
+        <item>@font/molengo</item>
+        <item>@font/neuton_extralight</item>
+        <item>@font/ramabhadra</item>
+        <item>@font/redressed</item>
+        <item>@font/revalia</item>
+        <item>@font/sniglet</item>
+        <item>@font/source_code_pro_extralight</item>
+        <item>@font/timmana</item>
+        <item>@font/vampiro_one</item>
+        <item>@font/viga</item>
+        <item>@font/warnes</item>
+    </array>
+</resources>

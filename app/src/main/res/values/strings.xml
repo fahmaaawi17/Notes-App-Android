@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TODO</string>
+    <string name="my_notes">My Notes</string>
+    <string name="search_note">Search Note</string>
+    <string name="type_note_here">Type Note Here...</string>
+    <string name="are_you_sure_you_want_to_delete_this_note">Are You Sure You Want To Delete This Note ?</string>
+    <string name="delte_note">delte note</string>
+    <string name="delete_note" />
+    <string name="delete_note1">Delete Note</string>
+    <string name="delete_note2">Delete Note</string>
+</resources>
